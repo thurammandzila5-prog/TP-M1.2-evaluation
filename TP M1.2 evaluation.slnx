@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TP M1.2 evaluation/TP M1.2 evaluation.vcxproj" />
+</Solution>
